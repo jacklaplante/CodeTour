@@ -2,6 +2,11 @@
 
 CodeTour is an IntelliJ Plugin developed in the context of my MSc Thesis. University of Macedonia, Greece.
 
+> **About this fork:** [jacklaplante/CodeTour](https://github.com/jacklaplante/CodeTour) is a lightweight,
+> Rider-tested continuation of the original project. It adds Microsoft-compatible code selections and fixes Rider
+> navigation and startup validation for repository files outside the loaded solution. See
+> [CONTRIBUTING.md](CONTRIBUTING.md) to build, install, or change the fork from another computer.
+
 **Original Name**: CodeTrailer
 > :exclamation: Renamed to CodeTour as a similar VSCode `GREAT` plugin already exist (https://github.com/microsoft/codetour), and thus this one would be compatible with it and would try to provide more enhanced experience.
 
@@ -93,12 +98,16 @@ repo https://github.com/LefterisXris/CodeTour/discussions
 
 ## Installation
 
-- Using IDE built-in plugin system:
+- Install the original release using Rider's built-in plugin system:
 
   <kbd>Settings/Preferences</kbd> > <kbd>Plugins</kbd> > <kbd>Marketplace</kbd> > <kbd>Search for "CodeTour"</kbd> >
   <kbd>Install Plugin</kbd>
 
-- Manually:
+- Install this fork by building it locally and selecting the generated ZIP in Rider:
+
+  Follow the short [fork build and installation guide](CONTRIBUTING.md#build-and-install-the-fork-in-rider).
+
+- Install an original release manually:
 
   Download the [latest release](https://github.com/LefterisXris/CodeTour/releases/latest) and install it manually using
   <kbd>Settings/Preferences</kbd> > <kbd>Plugins</kbd> > <kbd>⚙️</kbd> > <kbd>Install plugin from disk...</kbd>
